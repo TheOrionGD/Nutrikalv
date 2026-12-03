@@ -9,7 +9,7 @@ import type { UserProfile } from "./services/groqService";
 
 dotenv.config();
 console.log("🔐 Loaded environment variables");
-console.log("🚀 Starting NutriGuard Server...");
+console.log("🚀 Starting Nutrikalv Server...");
 
 // Remove local models, use imported ones
 console.log("📋 Database models initialized from shared library");
@@ -45,7 +45,7 @@ async function setupApp(app: express.Express) {
   const PORT = Number(process.env.PORT) || 3000;
 
   console.log("-----------------------------------------");
-  console.log("🛡️  NutriGuard Server: Security Fixes Active");
+  console.log("🛡️  Nutrikalv Server: Security Fixes Active");
   console.log("📊 Enhanced Error Diagnostics: Enabled");
   console.log("-----------------------------------------");
 
@@ -440,12 +440,12 @@ async function setupApp(app: express.Express) {
   console.log(`🚀 Starting server on port ${PORT}...`);
   if (process.env.NODE_ENV !== "production" && !process.env.VERCEL && !process.env.NETLIFY) {
     app.listen(PORT, "0.0.0.0", () => {
-      console.log(`🎉 NutriGuard server is running!`);
+      console.log(`🎉 Nutrikalv server is running!`);
       console.log(`🌐 Access your app at: http://localhost:${PORT}`);
       console.log(`📱 Mobile access: http://192.168.1.x:${PORT} (replace with your IP)`);
       console.log(`🔄 Hot reload: Enabled in development mode`);
       console.log(`📊 API endpoints: /api/*`);
-      console.log(`💾 Database: MongoDB Atlas (NutriGuard cluster)`);
+      console.log(`💾 Database: MongoDB Atlas (Nutrikalv cluster)`);
     });
   }
 }

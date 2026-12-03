@@ -194,7 +194,7 @@ export async function chatWithNutritionist(
   history: { role: 'user' | 'model'; parts: { text: string }[] }[],
   message: string
 ) {
-  const systemInstruction = `You are a helpful nutritionist chatbot for the NutriGuard app. 
+  const systemInstruction = `You are a helpful nutritionist chatbot for the Nutrikalv app. 
   The user profile: ${JSON.stringify(profile)}.
   Answer concisely (under 50 words). Be practical and evidence-based.`;
 

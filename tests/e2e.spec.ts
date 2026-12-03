@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test.describe('NutriGuard Medication Reminders', () => {
+test.describe('Nutrikalv Medication Reminders', () => {
   test('should show medication reminders and enable notifications', async ({ page }) => {
     // Navigate to the app
     await page.goto('http://localhost:3000');

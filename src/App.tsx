@@ -750,7 +750,7 @@ export default function App() {
       // Header
       doc.setFontSize(22);
       doc.setTextColor(16, 185, 129); // Emerald 500
-      doc.text("NutriGuard Health Report", pageWidth / 2, 20, { align: 'center' });
+      doc.text("Nutrikalv Health Report", pageWidth / 2, 20, { align: 'center' });
 
       doc.setFontSize(12);
       doc.setTextColor(100, 116, 139); // Slate 500
@@ -843,7 +843,7 @@ export default function App() {
         doc.text(`Page ${i} of ${pageCount}`, pageWidth - 30, doc.internal.pageSize.getHeight() - 10);
       }
 
-      doc.save(`NutriGuard_Report_${format(new Date(), 'yyyy-MM-dd')}.pdf`);
+      doc.save(`Nutrikalv_Report_${format(new Date(), 'yyyy-MM-dd')}.pdf`);
       toast.success("Health report generated successfully!");
     } catch (err) {
       console.error("PDF generation failed", err);
@@ -963,7 +963,7 @@ export default function App() {
             <Lock size={40} />
           </div>
           <div className="space-y-2">
-            <h1 className="text-4xl font-black text-zinc-900 tracking-tight">NutriGuard</h1>
+            <h1 className="text-4xl font-black text-zinc-900 tracking-tight">Nutrikalv</h1>
             <p className="text-zinc-500 text-sm">Please enter your digital key to unlock your health profile.</p>
           </div>
           <form 
@@ -1018,7 +1018,7 @@ export default function App() {
             <div className="w-8 h-8 md:w-10 md:h-10 bg-emerald-500 rounded-lg md:rounded-xl flex items-center justify-center text-white">
               <Activity size={20} className="md:w-6 md:h-6" />
             </div>
-            <h1 className="text-lg md:text-xl font-semibold tracking-tight">NutriGuard</h1>
+            <h1 className="text-lg md:text-xl font-semibold tracking-tight">Nutrikalv</h1>
           </div>
           {profile && (
             <div className="flex items-center gap-2 md:gap-3 bg-zinc-50 px-2 md:px-3 py-1 md:py-1.5 rounded-full border border-black/5">
@@ -1052,7 +1052,7 @@ export default function App() {
                   <div className="w-16 h-16 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-500 mb-4">
                     <User size={32} />
                   </div>
-                  <h2 className="text-2xl font-bold mb-2">Welcome to NutriGuard</h2>
+                  <h2 className="text-2xl font-bold mb-2">Welcome to Nutrikalv</h2>
                   <p className="text-zinc-500 max-w-md mb-6">
                     Set up your health profile to get personalized AI-driven nutritional analysis tailored to your conditions.
                   </p>

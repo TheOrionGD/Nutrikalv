@@ -1,6 +1,6 @@
-# NutriGuard - Smart Nutrition Application
+# Nutrikalv - Smart Nutrition Application
 
-A comprehensive, AI-powered nutrition tracking and health management web application that provides personalized dietary recommendations based on disease-specific health conditions. NutriGuard uses Groq's Llama 3 models to analyze meals from images or text descriptions, calculate nutritional breakdowns, and provide actionable health insights tailored to individual medical profiles.
+A comprehensive, AI-powered nutrition tracking and health management web application that provides personalized dietary recommendations based on disease-specific health conditions. Nutrikalv uses Groq's Llama 3 models to analyze meals from images or text descriptions, calculate nutritional breakdowns, and provide actionable health insights tailored to individual medical profiles.
 ---
 
 ## 📋 Table of Contents
@@ -235,7 +235,7 @@ Abdul/
 │   └── metadata.json             # App metadata
 │
 └── Database
-    └── MongoDB Atlas (NutriGuard cluster)
+    └── MongoDB Atlas (Nutrikalv cluster)
         ├── medications collection
         ├── meal_logs collection
         ├── water_logs collection
@@ -898,8 +898,8 @@ CMD ["npm", "run", "dev"]
 
 Build and run:
 ```bash
-docker build -t nutriguard .
-docker run -p 3000:3000 nutriguard
+docker build -t Nutrikalv .
+docker run -p 3000:3000 Nutrikalv
 ```
 
 #### 4. AWS / Google Cloud / Azure

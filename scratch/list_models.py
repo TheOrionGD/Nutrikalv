@@ -3,7 +3,7 @@ import os
 from dotenv import load_dotenv
 
 # Use absolute path for safety
-dotenv_path = r"e:\NutriGuard\.env"
+dotenv_path = r"e:\Nutrikalv\.env"
 load_dotenv(dotenv_path=dotenv_path)
 
 api_key = os.getenv("GEMINI_API_KEY")
